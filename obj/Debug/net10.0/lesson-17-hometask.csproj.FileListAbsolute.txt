@@ -1,0 +1,15 @@
+C:\Users\НР\Desktop\lesson-17-hometask\bin\Debug\net10.0\lesson-17-hometask.exe
+C:\Users\НР\Desktop\lesson-17-hometask\bin\Debug\net10.0\lesson-17-hometask.deps.json
+C:\Users\НР\Desktop\lesson-17-hometask\bin\Debug\net10.0\lesson-17-hometask.runtimeconfig.json
+C:\Users\НР\Desktop\lesson-17-hometask\bin\Debug\net10.0\lesson-17-hometask.dll
+C:\Users\НР\Desktop\lesson-17-hometask\bin\Debug\net10.0\lesson-17-hometask.pdb
+C:\Users\НР\Desktop\lesson-17-hometask\obj\Debug\net10.0\lesson-17-hometask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\НР\Desktop\lesson-17-hometask\obj\Debug\net10.0\lesson-17-hometask.AssemblyInfoInputs.cache
+C:\Users\НР\Desktop\lesson-17-hometask\obj\Debug\net10.0\lesson-17-hometask.AssemblyInfo.cs
+C:\Users\НР\Desktop\lesson-17-hometask\obj\Debug\net10.0\lesson-17-hometask.csproj.CoreCompileInputs.cache
+C:\Users\НР\Desktop\lesson-17-hometask\obj\Debug\net10.0\lesson-17-hometask.sourcelink.json
+C:\Users\НР\Desktop\lesson-17-hometask\obj\Debug\net10.0\lesson-17-hometask.dll
+C:\Users\НР\Desktop\lesson-17-hometask\obj\Debug\net10.0\refint\lesson-17-hometask.dll
+C:\Users\НР\Desktop\lesson-17-hometask\obj\Debug\net10.0\lesson-17-hometask.pdb
+C:\Users\НР\Desktop\lesson-17-hometask\obj\Debug\net10.0\lesson-17-hometask.genruntimeconfig.cache
+C:\Users\НР\Desktop\lesson-17-hometask\obj\Debug\net10.0\ref\lesson-17-hometask.dll
